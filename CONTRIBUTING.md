@@ -4,7 +4,7 @@
 
 1. Read [GOVERNANCE.md](GOVERNANCE.md) and pick a role: compliance, editor or reviewer. Code, data, and design and
    testing are options in the same form.
-2. Open the [application form](https://github.com/climateWiki26/klima-wiki-projekt/issues/new?template=application.yml).
+2. Open the [application form](https://github.com/climateWiki26/klima-wiki/issues/new?template=application.yml).
    You need a GitHub account. The form asks for the role, a few lines on what you bring, and an optional work sample.
 3. A maintainer answers in your issue.
 

@@ -10,7 +10,7 @@ body:
 
         **Before you write:** this form creates a public issue. Anyone can read it, so leave out anything private.
         If you would rather apply in private, write to application@digital-transform.eu and include your GitHub name.
-        The roles and the review rules are described in [GOVERNANCE.md](https://github.com/climateWiki26/klima-wiki-projekt/blob/main/GOVERNANCE.md).
+        The roles and the review rules are described in [GOVERNANCE.md](https://github.com/climateWiki26/klima-wiki/blob/main/GOVERNANCE.md).
   - type: dropdown
     id: role
     attributes:

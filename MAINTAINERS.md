@@ -4,7 +4,7 @@ How to publish this repository, handle applications and keep the landing page cu
 
 ## 1. Publish this repository (once)
 
-Create an empty public repository named `klima-wiki-projekt` on GitHub, without README or licence. Then, in this folder:
+Create an empty public repository named `klima-wiki` on GitHub, without README or licence. Then, in this folder:
 
 ```sh
 git init -b main
@@ -12,7 +12,7 @@ git config user.name "Klima-Wiki"
 git config user.email "wiki@digital-transform.eu"
 git add -A
 git commit -m "Project repository: landing page, application form, governance"
-git remote add origin git@github-klimawiki:climateWiki26/klima-wiki-projekt.git
+git remote add origin git@github-klimawiki:climateWiki26/klima-wiki.git
 git push -u origin main
 ```
 
@@ -22,21 +22,21 @@ not a personal one.
 Then in the repository settings on GitHub:
 
 1. **Pages:** Settings → Pages → Source "Deploy from a branch" → Branch `main`, folder `/ (root)`. After a minute the
-   page is at `https://climatewiki26.github.io/klima-wiki-projekt/`.
+   page is at `https://climatewiki26.github.io/klima-wiki/`.
 2. **Label:** Issues → Labels → New label `application`. The form applies this label only if it exists.
 3. **Check the form:** open the landing page, press "Open the application form" and look at the result.
 4. **About box:** add the Pages address as the repository's website.
 
 ### If the repository gets another owner or name
 
-The address `climateWiki26/klima-wiki-projekt` is written out in several files, and the Pages address
-`climatewiki26.github.io/klima-wiki-projekt` in two. List and replace them:
+The address `climateWiki26/klima-wiki` is written out in several files, and the Pages address
+`climatewiki26.github.io/klima-wiki` in two. List and replace them:
 
 ```sh
-grep -rnoiE "climatewiki26[./a-z]*klima-wiki-projekt" --exclude-dir=.git . | sort | uniq -c
+grep -rnoiE "climatewiki26[./a-z]*klima-wiki" --exclude-dir=.git . | sort | uniq -c
 # macOS:
-grep -rlE "climateWiki26/klima-wiki-projekt" --exclude-dir=.git . | xargs sed -i '' 's#climateWiki26/klima-wiki-projekt#NEWOWNER/NEWNAME#g'
-grep -rlE "climatewiki26.github.io/klima-wiki-projekt" --exclude-dir=.git . | xargs sed -i '' 's#climatewiki26.github.io/klima-wiki-projekt#newowner.github.io/NEWNAME#g'
+grep -rlE "climateWiki26/klima-wiki" --exclude-dir=.git . | xargs sed -i '' 's#climateWiki26/klima-wiki#NEWOWNER/NEWNAME#g'
+grep -rlE "climatewiki26.github.io/klima-wiki" --exclude-dir=.git . | xargs sed -i '' 's#climatewiki26.github.io/klima-wiki#newowner.github.io/NEWNAME#g'
 ```
 
 ## 2. Before you make it public

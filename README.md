@@ -6,8 +6,8 @@ events such as wars, laws and price shocks are linked to emissions one sourced s
 This repository is the public front door of the project. It holds the landing page, the rules for taking part and the
 application form. The application itself lives in three working repositories that are still private.
 
-**[Landing page](https://climatewiki26.github.io/klima-wiki-projekt/)** ·
-**[Apply](https://github.com/climateWiki26/klima-wiki-projekt/issues/new?template=application.yml)** ·
+**[Landing page](https://climatewiki26.github.io/klima-wiki/)** ·
+**[Apply](https://github.com/climateWiki26/klima-wiki/issues/new?template=application.yml)** ·
 **[Roles and review](GOVERNANCE.md)**
 
 ## Status
@@ -36,7 +36,7 @@ work for publication. [GOVERNANCE.md](GOVERNANCE.md) has the details.
 
 Help with code, data pipelines, design and testing is welcome too. Use the same form and pick the area.
 
-**To apply,** open the [application form](https://github.com/climateWiki26/klima-wiki-projekt/issues/new?template=application.yml).
+**To apply,** open the [application form](https://github.com/climateWiki26/klima-wiki/issues/new?template=application.yml).
 If you would rather apply in private, write to <application@digital-transform.eu> and include your GitHub name.
 [CONTRIBUTING.md](CONTRIBUTING.md) explains what happens next.
 
@@ -62,9 +62,11 @@ Two things to know first:
 
 | Repository | Content | Visibility |
 |---|---|---|
-| `klima-wiki` | The site: Astro and Svelte, built as static HTML. Also the crisis paths and stories. | private |
+| `klima-wiki` (application) | The site: Astro and Svelte, built as static HTML. Also the crisis paths and stories. | private |
 | `klima-data` | One Python pipeline per source, the source registry with licence status, the versioned data files. | private |
 | `klima-raw` | Raw files as fetched from the sources, each with a manifest. | private |
+
+The private application repository has the same name as this public one. They are two different repositories.
 
 Members are invited to the repositories they need. The repositories will be opened step by step once the licence is
 decided and only data from cleared sources is in them.
@@ -78,6 +80,6 @@ and Source Serif 4 (Copyright 2014-2023 Adobe, with Reserved Font Name 'Source')
 
 ## Questions
 
-Open an [issue](https://github.com/climateWiki26/klima-wiki-projekt/issues/new) or write to <wiki@digital-transform.eu>.
+Open an [issue](https://github.com/climateWiki26/klima-wiki/issues/new) or write to <wiki@digital-transform.eu>.
 
 Klima-Wiki is a working title.
