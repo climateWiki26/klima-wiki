@@ -1,0 +1,63 @@
+name: Application
+description: Apply to take part in Klima-Wiki as compliance checker, editor, reviewer or in another area.
+title: "Application: "
+labels: ["application"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for wanting to take part.
+
+        **Before you write:** this form creates a public issue. Anyone can read it, so leave out anything private.
+        If you would rather apply in private, write to application@digital-transform.eu and include your GitHub name.
+        The roles and the review rules are described in [GOVERNANCE.md](https://github.com/climateWiki26/klima-wiki-projekt/blob/main/GOVERNANCE.md).
+  - type: dropdown
+    id: role
+    attributes:
+      label: Which role are you applying for?
+      description: Pick the one you want to start in.
+      options:
+        - Compliance (source class and licence checks)
+        - Editor (new topics and content changes)
+        - Reviewer (does the text match the source?)
+        - Code (Astro and Svelte front end)
+        - Data (Python pipelines)
+        - Design and testing
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: What do you bring?
+      description: A few lines are enough. What have you done that helps in this role?
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: Work sample (optional)
+      description: >-
+        For example: one number checked against its source, the terms of use of one source and what they allow,
+        or one proposed correction with source and quote.
+    validations:
+      required: false
+  - type: input
+    id: topics
+    attributes:
+      label: Topics you know well (optional)
+      placeholder: "e.g. energy statistics, water, municipal politics, licensing"
+    validations:
+      required: false
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Please confirm
+      options:
+        - label: I read German well enough to work with German agencies, laws and statistics.
+          required: true
+        - label: I have read GOVERNANCE.md and the code of conduct.
+          required: true
+        - label: I understand that this application is a public issue.
+          required: true
+        - label: If I am admitted, my GitHub name, role and level may be listed in MEMBERS.md.
+          required: true
